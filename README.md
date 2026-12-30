@@ -251,10 +251,10 @@ Fetches a single saved scenario by ID.
 
 ## 7. Important Links
 
-- **Live Demo URL:** `<ADD_VERCEL_LIVE_DEMO_URL>`
-- **Health Endpoint URL:** `<ADD_VERCEL_LIVE_DEMO_URL>/health`
-- **Public GitHub Repository URL:** `<ADD_PUBLIC_GITHUB_REPO_URL>`
-- **Demo Video (2–3 min):** `<ADD_DEMO_VIDEO_URL>`
+- **Live Demo URL:** https://cloud-project-2n6wwle0e-satyam-cedd.vercel.app/
+- **Health Endpoint URL:** https://cloud-project-2n6wwle0e-satyam-cedd.vercel.app/health
+- **Public GitHub Repository URL:** https://github.com/Satyam0592-ABESEC/Cloud-Project.git
+- **Demo Video (2–3 min):** https://drive.google.com/file/d/1hSXBAKrmvQEbIifBf7VtB6DIvUjfllzF/view?usp=drivesdk
 
 ---
 
