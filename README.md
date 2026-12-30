@@ -3,7 +3,7 @@
 ## 1. Project Overview
 
 - **Project name:** CloudWise
-- **Student Name:** Satyam Singh
+- **Student Name:** Satyam Kumar
 - **University Roll Number:** 2500320101020
 - **Problem chosen:** Problem 2 — CloudWise (Service-model and cost advisor)
 - **Summary:** Interactive cloud advisor comparing IaaS, PaaS, SaaS, and on-premise costs with elasticity simulations.
