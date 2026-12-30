@@ -260,6 +260,6 @@ Fetches a single saved scenario by ID.
 
 ## 8. Declaration
 
-I, **Satyam Singh** (University Roll Number: **2500320101020**), declare that **CloudWise** is my individual work built during the 48-hour hackathon window for **Problem 2 — CloudWise (Service-model and cost advisor)**.
+I, **Satyam Kumar** (University Roll Number: **2500320101020**), declare that **CloudWise** is my individual work built during the 48-hour hackathon window for **Problem 2 — CloudWise (Service-model and cost advisor)**.
 
 **AI tools disclosure:** I used **Antigravity** and **Gemini** for code scaffolding, UI/UX drafting, and README structure. All architecture decisions, parameter verification, testing, and final review were completed and verified by me.
